@@ -6,15 +6,11 @@ import { getStore } from "@netlify/blobs";
 // next-up-1 ran in November 2026 (Tolkien won a Cradle tie; December reads The Hobbit and The Lord of the Rings). next-up-2 starts fresh for January.
 const POLL = "next-up-2";
 const OPTIONS = [
-  "dungeon-crawler-carl",
-  "tower-of-jack",
-  "the-wandering-inn",
-  "cradle",
-  "beware-of-chicken",
-  "heretical-fishing",
-  "iron-prince",
   "red-rising",
-  "old-mans-war",
+  "the-bloodsworn-saga",
+  "dungeon-crawler-carl",
+  "cradle",
+  "eisenhorn",
 ];
 const VOTER = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 const MAX_BODY = 512;
