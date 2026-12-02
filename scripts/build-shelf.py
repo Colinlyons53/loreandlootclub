@@ -83,7 +83,7 @@ bp.write_text(q)
 
 home = ROOT / "public/index.html"
 h = home.read_text()
-h = re.sub(r'<a href="/shelf">\d+ series finished</a>', f'<a href="/shelf">{n_series} series finished</a>', h)
+h = re.sub(r'<a href="/shelf">\d+ (?:series finished|complete series)</a>', f'<a href="/shelf">{n_series} complete series</a>', h)
 h = re.sub(r'About \d+ books, from all 19.*?</p>', f'About {n_books} books, from all 19 of The Wandering Inn and all 14 of The Wheel of Time to Dune and The Lord of the Rings, plus full-cast zombie audio drama. Filter it by genre or search for something you\'ve read.</p>', h, flags=re.S)
 home.write_text(h)
 

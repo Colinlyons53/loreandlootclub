@@ -6,7 +6,7 @@
   try {
     voter = localStorage.getItem('llc-voter');
     if (!voter) { voter = crypto.randomUUID(); localStorage.setItem('llc-voter', voter); }
-    mine = localStorage.getItem('llc-vote-next-up-1');
+    mine = localStorage.getItem('llc-vote-next-up-2');
   } catch (e) { voter = crypto.randomUUID ? crypto.randomUUID() : null; }
 
   function render(counts) {
@@ -33,7 +33,7 @@
       var prev = mine; mine = b.dataset.choice;
       buttons.forEach(function (x) { x.disabled = true; });
       call({ choice: mine, voter: voter }).then(function () {
-        try { localStorage.setItem('llc-vote-next-up-1', mine); } catch (e) {}
+        try { localStorage.setItem('llc-vote-next-up-2', mine); } catch (e) {}
       }).catch(function () { mine = prev; fail(); })
         .then(function () { buttons.forEach(function (x) { x.disabled = false; }); });
     });

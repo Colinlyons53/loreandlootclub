@@ -3,7 +3,8 @@ import { getStore } from "@netlify/blobs";
 
 // One blob per voter per poll: polls/<POLL>/<choice>/<voter>.
 // Tallies come from listing keys, so nothing is ever read-modify-written.
-const POLL = "next-up-1";
+// next-up-1 ran in November 2026 (The Hobbit won a Cradle tie). next-up-2 starts fresh for January.
+const POLL = "next-up-2";
 const OPTIONS = [
   "dungeon-crawler-carl",
   "tower-of-jack",
@@ -14,7 +15,7 @@ const OPTIONS = [
   "iron-prince",
   "red-rising",
   "old-mans-war",
-  "tolkien",
+  "the-lord-of-the-rings",
 ];
 const VOTER = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 const MAX_BODY = 512;
