@@ -11,6 +11,7 @@ const OPTIONS = [
   "dungeon-crawler-carl",
   "cradle",
   "eisenhorn",
+  "the-sun-eater",
 ];
 const VOTER = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 const MAX_BODY = 512;
